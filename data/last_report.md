@@ -1,6 +1,6 @@
 # UAE Pick 3 Any-6 Tracker
-_Generated: 13 Dec 2026, 11:16 AM Dubai (mode: reconcile)_
-_Last predict run: 13 Dec 2026, 9:43 AM Dubai_
+_Generated: 14 Dec 2026, 9:19 AM Dubai (mode: predict)_
+_Last predict run: 14 Dec 2026, 9:19 AM Dubai_
 _Last reconcile run: 13 Dec 2026, 11:16 AM Dubai_
 
 ## History
@@ -15,17 +15,17 @@ _Last reconcile run: 13 Dec 2026, 11:16 AM Dubai_
 - PerPositionFrequency: log-loss=4.8042, top1_hit_rate=2.0997%, n_scored=381
 - MarkovOrder1: log-loss=4.8542, top1_hit_rate=0.5249%, n_scored=381
 - MarkovOrder2: log-loss=4.8142, top1_hit_rate=1.8373%, n_scored=381
-- MLClassifier: log-loss=6.1000, top1_hit_rate=0.5249%, n_scored=381
-- **Selected:** PerPositionFrequency -- Forced override: predicting with PerPositionFrequency -- honest walk-forward selection would have picked UniformBaseline (no candidate beat chance by more than 1 standard error -- defaulting to UniformBaseline) (reconcile run -- results updated this run, no new pick generated)
+- MLClassifier: log-loss=6.0992, top1_hit_rate=0.5249%, n_scored=381
+- **Selected:** PerPositionFrequency -- Forced override: predicting with PerPositionFrequency -- honest walk-forward selection would have picked UniformBaseline (no candidate beat chance by more than 1 standard error -- defaulting to UniformBaseline) (results updated this run)
 - Log-loss computed over distinct-digit (ABC) draws only (~72% of days) -- non-distinct draws fall outside the Any-6 outcome space and always result in a loss for this play type.
 
 ## Tonight's Pick
-- Play type: **Any 6** | Target draw: **261213** (2026-12-13) | Stake: AED 5
-- Pick: **3-0-2**
+- Play type: **Any 6** | Target draw: **261214** (2026-12-14) | Stake: AED 5
+- Pick: **2-4-0**
 
 ## P&L Ledger
-- Days played: 159 | Staked: AED 795 | Won: AED 425
-- Net P&L: AED -370 | Actual RTP: 53.46% vs theoretical 51.00%
+- Days played: 160 | Staked: AED 800 | Won: AED 425
+- Net P&L: AED -375 | Actual RTP: 53.12% vs theoretical 51.00%
 - Expected wins: 0.852 | Actual wins: 1
 
 ## Fairness Audit (not a predictor)
