@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-20T21:01:17.140961+00:00",
-  "generated_at_dubai": "21 Dec 2026, 1:01 AM Dubai",
-  "mode": "reconcile",
-  "last_predict_at_dubai": "20 Dec 2026, 10:50 PM Dubai",
+  "generated_at": "2026-12-21T22:14:31.695779+00:00",
+  "generated_at_dubai": "22 Dec 2026, 2:14 AM Dubai",
+  "mode": "predict",
+  "last_predict_at_dubai": "22 Dec 2026, 2:14 AM Dubai",
   "last_reconcile_at_dubai": "21 Dec 2026, 1:01 AM Dubai",
-  "target_draw_id": "261221",
-  "target_date": "2026-12-21",
-  "predicted_combo": "n/a -- run predict mode first",
-  "predicted_digits_sorted": "n/a",
+  "target_draw_id": "261222",
+  "target_date": "2026-12-22",
+  "predicted_combo": "3-6-4",
+  "predicted_digits_sorted": "3-4-6",
   "play_type": "Any 6",
   "stake": 5,
   "last_result": {
@@ -20,17 +20,17 @@
     "days_resolved": 142
   },
   "pnl": {
-    "days_played": 166,
-    "total_staked": 830,
+    "days_played": 167,
+    "total_staked": 835,
     "total_won": 425,
-    "net_pnl": -405,
-    "actual_rtp": 0.5120481927710844,
+    "net_pnl": -410,
+    "actual_rtp": 0.5089820359281437,
     "theoretical_rtp": 0.51,
     "resolved_days": 142,
     "actual_wins": 1,
     "expected_wins": 0.852
   },
   "selected_model_name": "PerPositionFrequency",
-  "selection_reason": "Forced override: predicting with PerPositionFrequency -- honest walk-forward selection would have picked UniformBaseline (no candidate beat chance by more than 1 standard error -- defaulting to UniformBaseline) (reconcile run -- results updated this run, no new pick generated)",
+  "selection_reason": "Forced override: predicting with PerPositionFrequency -- honest walk-forward selection would have picked UniformBaseline (no candidate beat chance by more than 1 standard error -- defaulting to UniformBaseline) (results updated this run)",
   "honesty_banner": "Pick 3 is i.i.d. uniform. This pick does not beat the odds. Expected return \u2248 51% (\u224849% expected loss). For entertainment; play at most AED 5/day."
 }
