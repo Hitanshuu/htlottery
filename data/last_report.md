@@ -1,6 +1,6 @@
 # UAE Pick 3 Any-6 Tracker
-_Generated: 25 Dec 2026, 2:27 AM Dubai (mode: reconcile)_
-_Last predict run: 25 Dec 2026, 12:15 AM Dubai_
+_Generated: 26 Dec 2026, 12:06 AM Dubai (mode: predict)_
+_Last predict run: 26 Dec 2026, 12:06 AM Dubai_
 _Last reconcile run: 25 Dec 2026, 2:27 AM Dubai_
 
 ## History
@@ -16,16 +16,16 @@ _Last reconcile run: 25 Dec 2026, 2:27 AM Dubai_
 - MarkovOrder1: log-loss=4.8542, top1_hit_rate=0.5249%, n_scored=381
 - MarkovOrder2: log-loss=4.8142, top1_hit_rate=1.8373%, n_scored=381
 - MLClassifier: log-loss=6.1000, top1_hit_rate=0.5249%, n_scored=381
-- **Selected:** PerPositionFrequency -- Forced override: predicting with PerPositionFrequency -- honest walk-forward selection would have picked UniformBaseline (no candidate beat chance by more than 1 standard error -- defaulting to UniformBaseline) (reconcile run -- results updated this run, no new pick generated)
+- **Selected:** PerPositionFrequency -- Forced override: predicting with PerPositionFrequency -- honest walk-forward selection would have picked UniformBaseline (no candidate beat chance by more than 1 standard error -- defaulting to UniformBaseline) (results updated this run)
 - Log-loss computed over distinct-digit (ABC) draws only (~72% of days) -- non-distinct draws fall outside the Any-6 outcome space and always result in a loss for this play type.
 
 ## Tonight's Pick
-- Play type: **Any 6** | Target draw: **261225** (2026-12-25) | Stake: AED 5
-- Pick: **1-4-7**
+- Play type: **Any 6** | Target draw: **261226** (2026-12-26) | Stake: AED 5
+- Pick: **3-7-6**
 
 ## P&L Ledger
-- Days played: 170 | Staked: AED 850 | Won: AED 425
-- Net P&L: AED -425 | Actual RTP: 50.00% vs theoretical 51.00%
+- Days played: 171 | Staked: AED 855 | Won: AED 425
+- Net P&L: AED -430 | Actual RTP: 49.71% vs theoretical 51.00%
 - Expected wins: 0.852 | Actual wins: 1
 
 ## Fairness Audit (not a predictor)
