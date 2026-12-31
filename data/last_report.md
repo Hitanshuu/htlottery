@@ -1,6 +1,6 @@
 # UAE Pick 3 Any-6 Tracker
-_Generated: 31 Dec 2026, 3:52 AM Dubai (mode: predict)_
-_Last predict run: 31 Dec 2026, 3:52 AM Dubai_
+_Generated: 1 Jan 2027, 1:02 AM Dubai (mode: predict)_
+_Last predict run: 1 Jan 2027, 1:02 AM Dubai_
 _Last reconcile run: 30 Dec 2026, 3:00 AM Dubai_
 
 ## History
@@ -20,12 +20,12 @@ _Last reconcile run: 30 Dec 2026, 3:00 AM Dubai_
 - Log-loss computed over distinct-digit (ABC) draws only (~72% of days) -- non-distinct draws fall outside the Any-6 outcome space and always result in a loss for this play type.
 
 ## Tonight's Pick
-- Play type: **Any 6** | Target draw: **261231** (2026-12-31) | Stake: AED 5
-- Pick: **2-9-5**
+- Play type: **Any 6** | Target draw: **270101** (2027-01-01) | Stake: AED 5
+- Pick: **2-5-1**
 
 ## P&L Ledger
-- Days played: 175 | Staked: AED 875 | Won: AED 425
-- Net P&L: AED -450 | Actual RTP: 48.57% vs theoretical 51.00%
+- Days played: 176 | Staked: AED 880 | Won: AED 425
+- Net P&L: AED -455 | Actual RTP: 48.30% vs theoretical 51.00%
 - Expected wins: 0.852 | Actual wins: 1
 
 ## Fairness Audit (not a predictor)
